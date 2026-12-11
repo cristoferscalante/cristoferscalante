@@ -63,6 +63,24 @@ He desarrollado experiencia en **infraestructura**: administro mis propios **ser
   <img width="100%" src="https://raw.githubusercontent.com/cristoferscalante/cristoferscalante/output/snake.svg" alt="contribuciones"/>
 </picture>
 
+<img src="assets/divider.svg" width="100%"/>
+
+## `06` — Redes
+
+<p align="center">
+  <a href="https://www.instagram.com/cristoferscalante/"><img src="https://img.shields.io/badge/INSTAGRAM-@cristoferscalante-26FFDF?style=for-the-badge&labelColor=030707&logo=instagram&logoColor=26FFDF"/></a>
+  <a href="https://www.facebook.com/profile.php?id=100075262035511"><img src="https://img.shields.io/badge/FACEBOOK-Cristofer%20Scalante-26FFDF?style=for-the-badge&labelColor=030707&logo=facebook&logoColor=26FFDF"/></a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/v1tr0.dev/"><img src="https://img.shields.io/badge/V1TR0-@v1tr0.dev-26FFDF?style=for-the-badge&labelColor=030707&logo=instagram&logoColor=26FFDF"/></a>
+  <a href="https://www.tiktok.com/@v1tr0_tech"><img src="https://img.shields.io/badge/TIKTOK-@v1tr0__tech-26FFDF?style=for-the-badge&labelColor=030707&logo=tiktok&logoColor=26FFDF"/></a>
+  <a href="https://www.instagram.com/tecnocrypter/"><img src="https://img.shields.io/badge/TECNOCRYPTER-@tecnocrypter-26FFDF?style=for-the-badge&labelColor=030707&logo=instagram&logoColor=26FFDF"/></a>
+  <a href="https://t.me/V1tr0"><img src="https://img.shields.io/badge/TELEGRAM-@V1tr0-26FFDF?style=for-the-badge&labelColor=030707&logo=telegram&logoColor=26FFDF"/></a>
+</p>
+
+<img src="assets/divider.svg" width="100%"/>
+
 <p align="center">
   <a href="https://t.me/V1tr0"><img src="assets/footer.svg" width="100%" alt="V1TR0 — t.me/V1tr0 · v1tr0.com"/></a>
 </p>
