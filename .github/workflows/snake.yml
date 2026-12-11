@@ -14,12 +14,19 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?palette=github-light&color_snake=#025159&color_dots=#ebedf0,#b9f5ec,#5fe8d2,#26c9b0,#025159
             dist/snake-dark.svg?palette=github-dark&color_snake=#26FFDF&color_dots=#0b1414,#0B302D,#025159,#16a892,#26FFDF
+
+      - name: Generar tarjeta de estadisticas
+        run: |
+          sudo chown -R "$USER" dist
+          python3 .github/scripts/stats.py ${{ github.repository_owner }} 2021 dist/stats.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

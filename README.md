@@ -55,7 +55,7 @@ He desarrollado experiencia en **infraestructura**: administro mis propios **ser
 ## `05` — Actividad
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=cristoferscalante&hide_border=true&background=030707&ring=26FFDF&fire=26FFDF&currStreakNum=EEF7F6&sideNums=EEF7F6&currStreakLabel=26FFDF&sideLabels=B9C9C8&dates=5D6B6C&stroke=0B302D" width="100%"/>
+  <img src="https://raw.githubusercontent.com/cristoferscalante/cristoferscalante/output/stats.svg" width="100%" alt="Estadísticas de contribuciones"/>
 </p>
 
 <picture>
