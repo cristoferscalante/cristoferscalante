@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170">
+<style>.n{font-family:'Courier New',monospace;font-size:15px;font-weight:700;fill:#26FFDF}.a{font-family:'Courier New',monospace;font-size:14px;font-weight:700;fill:#EEF7F6;letter-spacing:2px}.b{font-family:'Courier New',monospace;font-size:11px;fill:#5D6B6C}</style>
+<rect x="0.5" y="0.5" width="999" height="169" rx="12" fill="#030707" stroke="#0B302D"/>
+<line x1="80" y1="70" x2="920" y2="70" stroke="#025159" stroke-width="2" stroke-dasharray="4 6"/>
+<circle r="5" fill="#26FFDF"><animateMotion path="M80 70 L920 70" dur="4.8s" repeatCount="indefinite"/></circle>
+<g><circle cx="80" cy="70" r="30" fill="#061010" stroke="#025159" stroke-width="2"/>
+<circle cx="80" cy="70" r="30" fill="none" stroke="#26FFDF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="80" y="75" text-anchor="middle" class="n">01</text>
+<text x="80" y="126" text-anchor="middle" class="a">IDEA</text>
+<text x="80" y="146" text-anchor="middle" class="b">descubrimiento</text></g><g><circle cx="248" cy="70" r="30" fill="#061010" stroke="#025159" stroke-width="2"/>
+<circle cx="248" cy="70" r="30" fill="none" stroke="#26FFDF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="248" y="75" text-anchor="middle" class="n">02</text>
+<text x="248" y="126" text-anchor="middle" class="a">DISEÑO</text>
+<text x="248" y="146" text-anchor="middle" class="b">UX · arquitectura</text></g><g><circle cx="416" cy="70" r="30" fill="#061010" stroke="#025159" stroke-width="2"/>
+<circle cx="416" cy="70" r="30" fill="none" stroke="#26FFDF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="1.6s" repeatCount="indefinite"/></circle>
+<text x="416" y="75" text-anchor="middle" class="n">03</text>
+<text x="416" y="126" text-anchor="middle" class="a">CÓDIGO</text>
+<text x="416" y="146" text-anchor="middle" class="b">full-stack</text></g><g><circle cx="584" cy="70" r="30" fill="#061010" stroke="#025159" stroke-width="2"/>
+<circle cx="584" cy="70" r="30" fill="none" stroke="#26FFDF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="2.4s" repeatCount="indefinite"/></circle>
+<text x="584" y="75" text-anchor="middle" class="n">04</text>
+<text x="584" y="126" text-anchor="middle" class="a">IA</text>
+<text x="584" y="146" text-anchor="middle" class="b">agentes · LLM</text></g><g><circle cx="752" cy="70" r="30" fill="#061010" stroke="#025159" stroke-width="2"/>
+<circle cx="752" cy="70" r="30" fill="none" stroke="#26FFDF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="3.2s" repeatCount="indefinite"/></circle>
+<text x="752" y="75" text-anchor="middle" class="n">05</text>
+<text x="752" y="126" text-anchor="middle" class="a">SEO</text>
+<text x="752" y="146" text-anchor="middle" class="b">Google · contenido</text></g><g><circle cx="920" cy="70" r="30" fill="#061010" stroke="#025159" stroke-width="2"/>
+<circle cx="920" cy="70" r="30" fill="none" stroke="#26FFDF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="4.0s" repeatCount="indefinite"/></circle>
+<text x="920" y="75" text-anchor="middle" class="n">06</text>
+<text x="920" y="126" text-anchor="middle" class="a">ESCALA</text>
+<text x="920" y="146" text-anchor="middle" class="b">VPS · Docker</text></g>
+</svg>

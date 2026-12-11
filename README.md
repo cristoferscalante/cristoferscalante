@@ -1,0 +1,68 @@
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Cristofer Bolaños Scalante — AI Engineer · Software Developer · SEO · CTO & Co-founder de V1TR0"/>
+</p>
+
+<p align="center">
+  <a href="https://v1tr0.com/"><img src="https://img.shields.io/badge/WEB-v1tr0.com-26FFDF?style=for-the-badge&labelColor=030707&logo=googlechrome&logoColor=26FFDF"/></a>
+  <a href="https://t.me/V1tr0"><img src="https://img.shields.io/badge/TELEGRAM-@V1tr0-26FFDF?style=for-the-badge&labelColor=030707&logo=telegram&logoColor=26FFDF"/></a>
+  <img src="https://img.shields.io/badge/ROL-CTO%20@%20V1TR0-26FFDF?style=for-the-badge&labelColor=030707&logo=github&logoColor=26FFDF"/>
+  <img src="https://img.shields.io/badge/BASE-Colombia-26FFDF?style=for-the-badge&labelColor=030707&logo=googlemaps&logoColor=26FFDF"/>
+  <img src="https://komarev.com/ghpvc/?username=cristoferscalante&style=for-the-badge&color=025159&label=VISITAS"/>
+</p>
+
+<img src="assets/divider.svg" width="100%"/>
+
+## `01` — Sobre mí
+
+<img src="assets/about.svg" width="100%" alt="Terminal: sobre mí"/>
+
+Soy **Ingeniero de IA y Desarrollador de Software**, cofundador y **CTO de [V1TR0](https://v1tr0.com/)**. Diseño, construyo y despliego productos completos: desde la interfaz hasta el servidor, pasando por los **agentes de IA** que los hacen inteligentes y el **SEO** que los hace visibles.
+
+Trabajo con **TypeScript y Python** de punta a punta: frontends en **Next.js / React**, APIs en **FastAPI y Node.js**, bases de datos **PostgreSQL y MongoDB**, y despliegues propios en **VPS con Docker y Nginx**. Integro modelos de **OpenAI, Claude y Gemini** en flujos reales —asistentes, auditorías, transcripciones, generación de contenido— y automatizo procesos con **n8n**.
+
+<img src="assets/divider.svg" width="100%"/>
+
+## `02` — Stack tecnológico
+
+<img src="assets/stack.svg" width="100%" alt="OpenAI · Claude · Gemini · LangChain · n8n · Python · Next.js · React · TypeScript · Tailwind · Three.js · FastAPI · Node.js · PostgreSQL · MongoDB · Redis · Docker · Nginx · Linux · GitHub Actions · Vercel · WordPress · WooCommerce · Search Console"/>
+
+<img src="assets/divider.svg" width="100%"/>
+
+## `03` — Productos que construyo en V1TR0
+
+<img src="assets/productos.svg" width="100%" alt="V1TR0 POS · TecnoCrypter · v1tr0.com · Agentes IA · Automatización · Hardware e IoT"/>
+
+| | Producto | Qué es |
+|:---:|---|---|
+| <img src="https://img.shields.io/badge/-POS-030707?style=flat-square&logo=shopify&logoColor=26FFDF"/> | **[V1TR0 POS](https://pos.v1tr0.com/)** | Punto de venta SaaS móvil con facturación electrónica DIAN, funciona offline como PWA |
+| <img src="https://img.shields.io/badge/-SEC-030707?style=flat-square&logo=letsencrypt&logoColor=26FFDF"/> | **[TecnoCrypter](https://tecnocrypter.com/)** | Plataforma de ciberseguridad: herramientas gratuitas y auditoría web con IA |
+| <img src="https://img.shields.io/badge/-WEB-030707?style=flat-square&logo=nextdotjs&logoColor=26FFDF"/> | **[v1tr0.com](https://v1tr0.com/)** | Sitio de la empresa en Next.js + Three.js, con blog SEO automatizado |
+| <img src="https://img.shields.io/badge/-IoT-030707?style=flat-square&logo=espressif&logoColor=26FFDF"/> | **[Hardware e IoT](https://v1tr0.com/hardware-iot)** | Soluciones LoRa de largo alcance y telemetría |
+
+<img src="assets/divider.svg" width="100%"/>
+
+## `04` — Cómo trabajo
+
+<img src="assets/flujo.svg" width="100%" alt="Idea → Diseño → Código → IA → SEO → Escala"/>
+
+- **IA aplicada, no de adorno:** agentes, RAG y automatizaciones que ahorran horas reales de trabajo.
+- **Producto completo:** frontend, backend, base de datos, infraestructura y despliegue, sin depender de terceros.
+- **SEO desde el código:** metadatos, datos estructurados, rendimiento y contenido pensados para posicionar en Google.
+- **Seguridad y escala:** servidores endurecidos, contenedores y builds reproducibles.
+
+<img src="assets/divider.svg" width="100%"/>
+
+## `05` — Actividad
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=cristoferscalante&hide_border=true&background=030707&ring=26FFDF&fire=26FFDF&currStreakNum=EEF7F6&sideNums=EEF7F6&currStreakLabel=26FFDF&sideLabels=B9C9C8&dates=5D6B6C&stroke=0B302D" width="100%"/>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cristoferscalante/cristoferscalante/output/snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/cristoferscalante/cristoferscalante/output/snake.svg" alt="contribuciones"/>
+</picture>
+
+<p align="center">
+  <a href="https://t.me/V1tr0"><img src="assets/footer.svg" width="100%" alt="V1TR0 — t.me/V1tr0 · v1tr0.com"/></a>
+</p>
