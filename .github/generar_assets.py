@@ -79,8 +79,8 @@ header = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" v
   <line x1="60" y1="158" x2="60" y2="158" stroke="{NEON}" stroke-width="1"><animate attributeName="x2" from="60" to="{60+full}" dur="1.2s" begin="2.9s" fill="freeze"/></line>
   <g font-family="{MONO}" font-size="16" fill="{MUTED}" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="3.2s" fill="freeze"/>
-    <text x="60" y="194">AI Engineer · Software Developer · SEO · CTO &amp; Co-founder</text>
-    <text x="60" y="224" font-size="13" fill="{NEON}" font-style="italic">Convierto ideas en productos con IA que escalan y posicionan.</text>
+    <text x="60" y="194">Full Stack · Infraestructura &amp; DevOps · IA para empresas · CTO</text>
+    <text x="60" y="224" font-size="13" fill="{NEON}" font-style="italic">Construyo sistemas completos: del código al servidor, con IA integrada.</text>
     <text x="60" y="258" font-size="11" fill="{DIM}" letter-spacing="3">COLOMBIA · V1TR0 · EST. CODE</text>
   </g>
   <g transform="translate(850,150)">
@@ -106,13 +106,15 @@ lines = [
     ('c', '$ npx tsx sobre_mi.ts'),
     None,
     ('raw', f'<tspan class="k">const</tspan> cristofer = {{'),
-    ('raw', f'  rol:      [<tspan class="s">"AI Engineer"</tspan>, <tspan class="s">"Software Developer"</tspan>, <tspan class="s">"SEO"</tspan>, <tspan class="s">"CTO"</tspan>],'),
+    ('raw', f'  rol:      [<tspan class="s">"Full Stack Developer"</tspan>, <tspan class="s">"DevOps"</tspan>, <tspan class="s">"CTO"</tspan>],'),
+    ('raw', f'  infra:    [<tspan class="s">"VPS Linux"</tspan>, <tspan class="s">"Docker"</tspan>, <tspan class="s">"Nginx"</tspan>, <tspan class="s">"CI/CD"</tspan>],'),
+    ('raw', f'  ia:       <tspan class="s">"agentes y automatización para empresas"</tspan>,'),
     ('raw', f'  empresa:  <tspan class="s">"V1TR0 — cofundador y CTO"</tspan>,'),
-    ('raw', f'  construye: [<tspan class="s">"SaaS"</tspan>, <tspan class="s">"agentes IA"</tspan>, <tspan class="s">"automatización"</tspan>, <tspan class="s">"IoT"</tspan>],'),
+    ('raw', f'  construye: [<tspan class="s">"SaaS"</tspan>, <tspan class="s">"sistemas"</tspan>, <tspan class="s">"IoT"</tspan>],'),
     ('raw', f'  stack:    <tspan class="s">"TypeScript + Python"</tspan>,'),
     ('raw', f'  base:     <tspan class="s">"Colombia"</tspan>,'),
     ('raw', '};'),
-    ('c', '// idea → producto con IA → posicionado en Google → ventas'),
+    ('c', '// código → servidor → IA en producción → negocio que escala'),
 ]
 rows = []; y = 76; delay = 0.2
 for ln in lines:
@@ -125,20 +127,20 @@ chip_traces = []
 for i, (dx, dy, ex, ey) in enumerate([(-40,-20,-95,-20),(-40,0,-110,0),(-40,20,-95,20),(40,-20,95,-20),(40,0,110,0),(40,20,95,20),(-20,-40,-20,-95),(0,-40,0,-105),(20,-40,20,-95),(-20,40,-20,95),(0,40,0,105),(20,40,20,95)]):
     chip_traces.append(f'<path d="M{dx} {dy} L{ex} {ey}" stroke="{PET}" stroke-width="2"/><circle cx="{ex}" cy="{ey}" r="3.5" fill="{BG}" stroke="{NEON}"/>'
                        f'<circle r="2.5" fill="{NEON}"><animateMotion path="M{ex} {ey} L{dx} {dy}" dur="1.8s" begin="{i*0.15:.2f}s" repeatCount="indefinite"/></circle>')
-about = f'''<svg xml:space="preserve" xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+about = f'''<svg xml:space="preserve" xmlns="http://www.w3.org/2000/svg" width="1000" height="344" viewBox="0 0 1000 344">
   <style>
     .l{{white-space:pre;font-family:{MONO};font-size:15px;fill:{MUTED};opacity:0;animation:in .4s ease forwards}}
     .k{{fill:{NEON};font-weight:700}}.c{{fill:{DIM}}}.s{{fill:{WHITE}}}
     @keyframes in{{to{{opacity:1}}}}
     .cur{{opacity:0;animation:in .1s 4.4s forwards, blink 1s 4.5s steps(1) infinite}}@keyframes blink{{50%{{opacity:0}}}}
   </style>
-  <rect x="0.5" y="0.5" width="999" height="319" rx="12" fill="{BG}" stroke="{PET}"/>
+  <rect x="0.5" y="0.5" width="999" height="343" rx="12" fill="{BG}" stroke="{PET}"/>
   <path d="M0.5 40 H999.5" stroke="{LINE}"/>
   <g fill="none" stroke="{NEON}" opacity=".7"><circle cx="24" cy="20" r="6"/><circle cx="44" cy="20" r="6"/><circle cx="64" cy="20" r="6"/></g>
   <text x="500" y="25" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{DIM}">cristofer@v1tr0 — ~/sobre_mi.ts</text>
   {''.join(rows)}
   <rect class="cur" x="30" y="{y-14}" width="10" height="18" fill="{NEON}"/>
-  <g transform="translate(845,180)">
+  <g transform="translate(845,192)">
     {''.join(chip_traces)}
     <rect x="-42" y="-42" width="84" height="84" rx="10" fill="{CARD}" stroke="{NEON}" stroke-width="2"/>
     <rect x="-30" y="-30" width="60" height="60" rx="6" fill="none" stroke="{PET}"/>

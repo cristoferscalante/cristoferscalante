@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Cristofer Bolaños Scalante — AI Engineer · Software Developer · SEO · CTO & Co-founder de V1TR0"/>
+  <img src="assets/header.svg" width="100%" alt="Cristofer Bolaños Scalante — Full Stack · Infraestructura & DevOps · IA para empresas · CTO de V1TR0"/>
 </p>
 
 <p align="center">
@@ -16,9 +16,9 @@
 
 <img src="assets/about.svg" width="100%" alt="Terminal: sobre mí"/>
 
-Soy **Ingeniero de IA y Desarrollador de Software**, cofundador y **CTO de [V1TR0](https://v1tr0.com/)**. Diseño, construyo y despliego productos completos: desde la interfaz hasta el servidor, pasando por los **agentes de IA** que los hacen inteligentes y el **SEO** que los hace visibles.
+Soy **Desarrollador Full Stack**, cofundador y **CTO de [V1TR0](https://v1tr0.com/)**. Construyo sistemas completos de punta a punta: interfaces en **Next.js / React**, APIs en **FastAPI y Node.js**, bases de datos **PostgreSQL y MongoDB**, y todo lo que hay debajo para que funcionen en producción.
 
-Trabajo con **TypeScript y Python** de punta a punta: frontends en **Next.js / React**, APIs en **FastAPI y Node.js**, bases de datos **PostgreSQL y MongoDB**, y despliegues propios en **VPS con Docker y Nginx**. Integro modelos de **OpenAI, Claude y Gemini** en flujos reales —asistentes, auditorías, transcripciones, generación de contenido— y automatizo procesos con **n8n**.
+He desarrollado experiencia en **infraestructura**: administro mis propios **servidores VPS Linux**, contenedores con **Docker**, proxies con **Nginx**, despliegues automatizados con **CI/CD** y endurecimiento de seguridad. Sobre esa base integro **IA en empresas y sistemas**: agentes y asistentes con **OpenAI, Claude y Gemini**, auditorías y transcripciones automáticas, y flujos con **n8n** que ahorran horas reales de trabajo.
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -45,10 +45,10 @@ Trabajo con **TypeScript y Python** de punta a punta: frontends en **Next.js / R
 
 <img src="assets/flujo.svg" width="100%" alt="Idea → Diseño → Código → IA → SEO → Escala"/>
 
-- **IA aplicada, no de adorno:** agentes, RAG y automatizaciones que ahorran horas reales de trabajo.
+- **IA en empresas y sistemas:** agentes, RAG y automatizaciones integrados a los procesos reales del negocio.
 - **Producto completo:** frontend, backend, base de datos, infraestructura y despliegue, sin depender de terceros.
 - **SEO desde el código:** metadatos, datos estructurados, rendimiento y contenido pensados para posicionar en Google.
-- **Seguridad y escala:** servidores endurecidos, contenedores y builds reproducibles.
+- **Infraestructura propia:** servidores VPS endurecidos, Docker, Nginx, CI/CD y builds reproducibles.
 
 <img src="assets/divider.svg" width="100%"/>
 
