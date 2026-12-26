@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+<style>
+.l{font-family:'Courier New',monospace;font-size:12px;letter-spacing:3px;fill:#26FFDF}
+.v{font-family:'Courier New',monospace;font-size:34px;font-weight:700}
+.s{font-family:'Courier New',monospace;font-size:11px;fill:#5D6B6C}
+.p{opacity:0;animation:in .6s ease forwards}@keyframes in{to{opacity:1}}
+</style>
+<rect x="0.5" y="0.5" width="999" height="179" rx="14" fill="#030707" stroke="#025159"/>
+<g class="p" style="animation-delay:0.00s">
+ <rect x="15" y="15" width="235" height="150" rx="12" fill="#061010" stroke="#0B302D"/>
+ <text x="132.5" y="50" text-anchor="middle" class="l">TOTAL</text>
+ <text x="132.5" y="105" text-anchor="middle" class="v" fill="#EEF7F6">4.962</text>
+ <text x="132.5" y="140" text-anchor="middle" class="s">desde 4 dic 2021</text>
+</g><g class="p" style="animation-delay:0.15s">
+ <rect x="260" y="15" width="235" height="150" rx="12" fill="#061010" stroke="#0B302D"/>
+ <text x="377.5" y="50" text-anchor="middle" class="l">ÚLTIMO AÑO</text>
+ <text x="377.5" y="105" text-anchor="middle" class="v" fill="#EEF7F6">4.079</text>
+ <text x="377.5" y="140" text-anchor="middle" class="s">contribuciones</text>
+</g><g class="p" style="animation-delay:0.30s">
+ <rect x="505" y="15" width="235" height="150" rx="12" fill="#061010" stroke="#26FFDF"/>
+ <text x="622.5" y="50" text-anchor="middle" class="l">RACHA ACTUAL</text>
+ <text x="622.5" y="105" text-anchor="middle" class="v" fill="#26FFDF">0 días</text>
+ <text x="622.5" y="140" text-anchor="middle" class="s">sin racha activa</text>
+</g><g class="p" style="animation-delay:0.45s">
+ <rect x="750" y="15" width="235" height="150" rx="12" fill="#061010" stroke="#0B302D"/>
+ <text x="867.5" y="50" text-anchor="middle" class="l">RACHA MÁS LARGA</text>
+ <text x="867.5" y="105" text-anchor="middle" class="v" fill="#EEF7F6">13 días</text>
+ <text x="867.5" y="140" text-anchor="middle" class="s">24 may 2026 – 5 jun 2026</text>
+</g>
+</svg>
